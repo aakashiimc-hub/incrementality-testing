@@ -1,0 +1,14 @@
+# --- Vercel runtime (api/index.py only needs fastapi) ---
+fastapi>=0.100
+
+# --- Local analysis pipeline (not deployed to Vercel) ---
+# Run: pip install -r requirements.txt  (local dev / CI only)
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+statsmodels>=0.14
+plotly>=5.15
+click>=8.1
+uvicorn>=0.23
+jinja2>=3.1
+pyyaml>=6.0

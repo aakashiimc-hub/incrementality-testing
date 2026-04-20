@@ -1,0 +1,25 @@
+market: MY
+brand_keywords:
+  - carro
+  - jual kereta
+  - sell car
+  - beli kereta
+
+analysis:
+  max_lag: 30
+  significance_level: 0.05
+  min_data_points: 90
+  seasonality_period: 7
+
+causal_impact:
+  spend_drop_threshold: 0.80
+  min_off_days: 3
+  min_pre_period_days: 30
+
+geo_holdout:
+  max_test_region_share: 0.30
+
+output:
+  dashboard: true
+  report: true
+  report_format: html  # html, pdf, or both
